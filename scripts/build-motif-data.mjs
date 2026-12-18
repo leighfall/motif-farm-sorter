@@ -49,6 +49,17 @@ const PIECE_SUFFIXES = [
 // those truncated forms back to the canonical style name.
 const STYLE_NAME_PREFIX_ALIASES = [["coldharbour dom.", "coldharbour dominator"]];
 
+// A few motif books use a non-standard piece name in-game (Scalecaller's
+// shoulders book is "Scalecaller Cops", Kindred's Concord uses singular
+// names). Map them to the standard piece name so they line up with every
+// other style.
+const PIECE_NAME_ALIASES = {
+  cops: "shoulders",
+  dagger: "daggers",
+  helmet: "helmets",
+  shield: "shields",
+};
+
 function splitStyleAndPiece(rawStyleAndPiece) {
   let styleAndPiece = rawStyleAndPiece;
   for (const [alias, canonical] of STYLE_NAME_PREFIX_ALIASES) {
@@ -72,7 +83,11 @@ function splitStyleAndPiece(rawStyleAndPiece) {
   }
   // Fallback: last word is the piece, everything before it is the style.
   const words = styleAndPiece.split(" ");
-  return { styleName: words.slice(0, -1).join(" "), pieceName: words.at(-1) };
+  const pieceName = words.at(-1);
+  return {
+    styleName: words.slice(0, -1).join(" "),
+    pieceName: PIECE_NAME_ALIASES[pieceName.toLowerCase()] ?? pieceName,
+  };
 }
 
 /** Finds the substring "[itemId]={...}" with balanced braces, or null. */

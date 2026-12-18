@@ -50,7 +50,11 @@ function App() {
     const bySourceType =
       activeFilter === 'all' ? motifRows : motifRows.filter((row) => row.sourceType === activeFilter);
 
-    const filtered = hideStylePiece ? bySourceType.filter((row) => row.pieceName !== 'style') : bySourceType;
+    // 'tome edition' is the Psijic full style book ("Psijic Style, Tome
+    // Edition"), so it's hidden along with the regular style books.
+    const filtered = hideStylePiece
+      ? bySourceType.filter((row) => row.pieceName !== 'style' && row.pieceName !== 'tome edition')
+      : bySourceType;
 
     const directionMultiplier = motifSort.direction === 'asc' ? 1 : -1;
 

@@ -8062,19 +8062,6 @@
   {
     "chapterId": 59,
     "styleName": "scalecaller",
-    "pieceName": "cops",
-    "itemIds": [
-      18470
-    ],
-    "avgPrice": 15710.21,
-    "minPrice": 9999,
-    "maxPrice": 35000,
-    "listingCount": 38,
-    "noListings": false
-  },
-  {
-    "chapterId": 59,
-    "styleName": "scalecaller",
     "pieceName": "daggers",
     "itemIds": [
       18511
@@ -8148,6 +8135,19 @@
     "minPrice": 5000,
     "maxPrice": 22000,
     "listingCount": 22,
+    "noListings": false
+  },
+  {
+    "chapterId": 59,
+    "styleName": "scalecaller",
+    "pieceName": "shoulders",
+    "itemIds": [
+      18470
+    ],
+    "avgPrice": 15710.21,
+    "minPrice": 9999,
+    "maxPrice": 35000,
+    "listingCount": 38,
     "noListings": false
   },
   {
@@ -20360,7 +20360,7 @@
   {
     "chapterId": 123,
     "styleName": "kindred's concord",
-    "pieceName": "dagger",
+    "pieceName": "daggers",
     "itemIds": [
       27276
     ],
@@ -20386,7 +20386,7 @@
   {
     "chapterId": 123,
     "styleName": "kindred's concord",
-    "pieceName": "helmet",
+    "pieceName": "helmets",
     "itemIds": [
       27328
     ],
@@ -20425,7 +20425,7 @@
   {
     "chapterId": 123,
     "styleName": "kindred's concord",
-    "pieceName": "shield",
+    "pieceName": "shields",
     "itemIds": [
       27385
     ],
